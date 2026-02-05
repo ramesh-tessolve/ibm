@@ -1,0 +1,9 @@
+{
+  "has_pdl": false,
+  "module": "scan",
+  "pattern": "stan-bin",
+  "source": "/home/ramesh/source-files",
+  "timestamp": "2026-02-05T16:36:24Z",
+  "type": "debug",
+  "user": "ramesh"
+}
